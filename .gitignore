@@ -48,3 +48,6 @@ app.*.map.json
 lib/config/api_keys.dart
 config.bat
 node_modules
+
+# Prevent zip files from being committed (triggers AV scanners)
+*.zip
